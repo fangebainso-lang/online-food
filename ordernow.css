@@ -1,0 +1,31 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+    background: #f4f4f4;
+}
+
+.menu {
+    margin: 20px 0;
+}
+
+.item {
+    background: white;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+input[type="number"] {
+    width: 60px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #ff6600;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e65c00;
+}

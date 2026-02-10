@@ -1,0 +1,217 @@
+/* ================= GLOBAL ================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f8f9fa;
+    color:#333;
+    line-height:1.6;
+}
+
+/* ================= CONTAINER ================= */
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* ================= NAVBAR ================= */
+nav{
+    background:#ffffff;
+    padding:20px 0;
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+.nav-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:700;
+    color:#f04e30;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#f04e30;
+}
+
+/* ================= HERO SECTION ================= */
+.about-hero{
+    height:60vh;
+    background:url('https://images.unsplash.com/photo-1499028344343-cd173ffc68a9') center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:#fff;
+    position:relative;
+}
+
+.about-hero::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.6);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+}
+
+.hero-content h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+/* ================= ABOUT SECTION ================= */
+.about-section{
+    padding:80px 0;
+}
+
+.about-content{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.about-content .text{
+    flex:1;
+}
+
+.about-content .image{
+    flex:1;
+}
+
+.about-content img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* ================= MISSION & VISION ================= */
+.mission-vision{
+    padding:80px 0;
+    background:#ffffff;
+}
+
+.cards{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    flex:1;
+    min-width:250px;
+    background:#f04e30;
+    color:#fff;
+    padding:30px;
+    border-radius:10px;
+    transition:0.3s ease;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* ================= TEAM SECTION ================= */
+.team{
+    padding:80px 0;
+    text-align:center;
+}
+
+.section-title{
+    margin-bottom:40px;
+    font-size:28px;
+}
+
+.team-members{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.team-card{
+    background:#ffffff;
+    padding:20px;
+    width:250px;
+    border-radius:10px;
+    transition:0.3s ease;
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.team-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.team-card img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:15px;
+}
+
+/* ================= FOOTER ================= */
+footer{
+    background:#222;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+
+    .nav-links{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .about-content{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .cards{
+        flex-direction:column;
+    }
+
+    .team-members{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .hero-content h1{
+        font-size:28px;
+    }
+}

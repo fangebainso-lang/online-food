@@ -1,0 +1,136 @@
+<footer>
+  <div class="footer-container">
+    <!-- About Section -->
+    <div class="footer-section about">
+      <h3>About Us</h3>
+      <p>Delicious meals delivered to your doorstep daily. Savory flavors, fresh ingredients, and exceptional service.</p>
+    </div>
+
+    <!-- Quick Links Section -->
+    <div class="footer-section links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="order.html">Order Online</a></li>
+        <li><a href="/contact">Contact</a></li>
+        <div id="footer"></div>
+          <a href="order.html" class="main-btn">Order Now</a>
+      </ul>
+    </div>
+    <script>
+        fetch()
+        then("response => response.text"())
+        .then(response => {
+            document.getElementById ("footer").innerHTML =data;
+        });
+    </script>
+
+    <!-- Contact Section -->
+    <div class="footer-section contact">
+      <h3>Contact</h3>
+      <p>123 Food Street, Flavor Town, FT 45678</p>
+      <p>Email: info@foodie.com</p>
+      <p>Phone: +1-234-567-8901</p>
+    </div>
+
+    <!-- Social Media Section -->
+    <div class="footer-section social">
+      <h3>Follow Us</h3>
+      <a href="#"><img src="fa.PNG" alt="Facebook"></a>
+      <a href="#"><img src="ins.PNG" alt="Instagram"></a>
+      <a href="#"><img src="tw.PNG" alt="Twitter"></a>
+      <a href="#"><img src="tik.PNG" alt="Tiktok"></a>
+
+
+    </div>
+  </div>
+
+</footer>
+
+<style>
+  footer {
+    background-color: #060405;
+    color: #fff;
+    padding: 40px 0;
+    font-family: Arial, sans-serif;
+  }
+
+  .footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .footer-section {
+    flex: 1 1 200px;
+    margin: 20px;
+  }
+
+  .footer-section h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #e62263;
+  }
+
+  .footer-section a {
+    color: #fff;
+    text-decoration: none;
+  }
+
+  .footer-section ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .footer-section ul li {
+    margin-bottom: 10px;
+  }
+
+  .footer-section p {
+    margin-bottom: 10px;
+  }
+
+  .footer-section.social a img {
+    width: 25px;
+    margin-right: 10px;
+    vertical-align: middle;
+  }
+
+  .footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    border-top: 1px solid #444;
+    padding-top: 15px;
+  }
+
+  @media (max-width: 768px) {
+    .footer-container {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .footer-section {
+      margin: 15px 0;
+    }
+  }
+</style>
+pizza: {
+            title: "Garri & Eru",
+            text: "Eru with beef, Eru with stock fish, Eru with dry fish, Eru with cow skin, and mixed-protein eru served."
+        },
+        salad: {
+            title: "Plantain & Ndole",
+            text: "Classic cameroonian ndole cooked with peanuts and seasonings, paired with fried or boiled plantain.Choice of beef,fish,shrimp,or assorted protein."
+        },
+        dessert: {
+            title: "Fried rice & chicken",
+            text: "Delicious vegetable fried rice served with crispy fried chicken,grilled chicken,freshly prepared and full of flavor."
+        },
+        drinks: {
+            title: "Fufu & katikati",
+            text: "Roasted or boiled corn serve with flavorful katikati chicken,prepared with traditional spices and prepared soauce."
+        }
